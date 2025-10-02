@@ -1,0 +1,46 @@
+{
+    "version": 1,
+    "name": "CubeControls",
+    "maps": [
+        {
+            "name": "Cube",
+            "id": "19632ff5-efbf-4fcc-9c9d-ec9a3815aed4",
+            "actions": [
+                {
+                    "name": "Rotate",
+                    "type": "Button",
+                    "id": "51230e77-8f8d-477c-92c4-5d6150be13d8",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "4899340e-47cc-42a1-91d0-9267babc98b4",
+                    "path": "<Keyboard>/r",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Rotate",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "1d4ac1d2-a5eb-4b05-9bde-a9e7752bcd02",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Rotate",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
